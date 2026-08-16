@@ -1,0 +1,677 @@
+Privacy Policy
+
+Last Updated: 15/08/2026
+
+This Privacy Policy explains how Apartly ("we", "us", "our", or "the App") collects, uses, stores, protects, and manages information when you use our mobile application.
+
+By using the App, you acknowledge that you have read and understood this Privacy Policy.
+
+1. About the Application
+
+Apartly is an apartment and society management application designed to help residents and society management manage apartment-related activities such as payments, maintenance requests, complaints, bookings, visitors, notices, society services, resident information, apartment information, and user profiles.
+
+Developer/Organization: [Developer or Organization Name]
+App Name: Apartly
+
+
+---
+
+2. Information We Collect
+
+We collect only the information reasonably necessary to provide and operate the features of the App.
+
+Depending on the features enabled by your society and your use of the App, the following information may be collected or stored.
+
+A. Account Information
+
+When you create or use an account, we may collect:
+
+- Name
+- Email address
+- Phone number, if provided
+- Password or authentication credentials, where applicable
+- Firebase Authentication user identifier
+- Profile information
+- Account and access information
+
+Authentication information is processed through the authentication services configured for the App.
+
+B. Apartment and Resident Information
+
+To provide apartment-management functionality, the App may store:
+
+- Apartment/flat number
+- Building or wing information
+- Resident name
+- Resident status or role
+- Household-related information provided by the user or society management
+- Apartment-related records
+- Resident identification within the society
+
+The exact information collected may depend on the configuration of your society.
+
+C. Maintenance and Complaint Information
+
+If you submit a maintenance request or complaint, we may collect:
+
+- Complaint or issue description
+- Category of the issue
+- Request status
+- Date and time of submission
+- Apartment-related information
+- Communication or remarks associated with the request
+- Images or attachments, if the feature is enabled and you choose to provide them
+
+D. Visitor Information
+
+If you use visitor-management features, the App may process information such as:
+
+- Visitor name
+- Visitor contact information, if provided
+- Visit details
+- Visit date and time
+- Visitor status
+- Apartment associated with the visit
+- Other information voluntarily entered for visitor management
+
+E. Booking Information
+
+When using booking features, we may store:
+
+- Booking details
+- Selected facility or service
+- Booking date and time
+- Booking status
+- Apartment or resident information associated with the booking
+
+F. Payment and Maintenance-Due Information
+
+The App may store information related to society payments and maintenance dues, including:
+
+- Maintenance amount
+- Amount due
+- Payment status
+- Payment date
+- Transaction/reference information
+- Apartment or resident information associated with the payment
+
+Unless specifically stated otherwise, the App does not require you to provide complete card or banking credentials merely to display society payment records.
+
+If a third-party payment provider is integrated into the App in the future, its own privacy policy and terms may also apply.
+
+G. Notices and Communications
+
+The App may store or display:
+
+- Society notices
+- Announcements
+- Important updates
+- Messages or information published by authorized society management
+
+H. Profile Information
+
+Information you choose to provide in your profile may include:
+
+- Name
+- Profile photo, if supported
+- Contact details
+- Apartment information
+- Other profile information provided through the App
+
+---
+
+3. Information Collected Automatically
+
+Depending on the Firebase services and other software components enabled in the App, certain technical information may be processed automatically, such as:
+
+- Device type
+- Operating system and version
+- App version
+- Device or installation identifiers
+- IP address
+- Basic technical information
+- Authentication and security information
+- App performance or diagnostic information, if applicable
+
+The exact information processed depends on the Firebase services and other SDKs actually enabled in the published version of the App.
+
+---
+
+4. How We Use Your Information
+
+We use collected information to:
+
+- Create and manage user accounts
+- Authenticate users
+- Provide apartment-management services
+- Display apartment and resident information
+- Manage maintenance requests
+- Process and display complaint information
+- Manage visitors
+- Manage facility bookings
+- Display maintenance dues and payment records
+- Display society notices and announcements
+- Provide society services
+- Maintain user profiles
+- Communicate important society-related information
+- Maintain the security of the App
+- Prevent unauthorized access or misuse
+- Troubleshoot technical problems
+- Improve the reliability and functionality of the App
+- Comply with applicable legal obligations
+
+We do not use personal information for purposes unrelated to the operation of the App unless permitted by applicable law or with appropriate user consent.
+
+---
+
+5. Firebase Services
+
+The App uses Google Firebase services to support features such as authentication, cloud data storage, application functionality, and security.
+
+Depending on the version and configuration of the App, Firebase services may include:
+
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Cloud Messaging
+- Firebase Crashlytics
+- Firebase Storage
+- Other Firebase services that may be enabled in the future
+
+Firebase processes data on behalf of the application developer according to the applicable Firebase terms and privacy documentation.
+
+Firebase states that data transmitted to Firebase services is protected using encryption in transit, and several Firebase services also provide encryption at rest.
+
+For more information about Firebase privacy and security practices, please refer to Google's Firebase privacy documentation.
+
+---
+
+6. Data Storage
+
+Information submitted through the App may be stored using cloud services, including Firebase services such as Cloud Firestore, Firebase Authentication, or Firebase Storage, depending on the features implemented in the App.
+
+Access to stored information is controlled through authentication and application security rules.
+
+Society-related information may be accessible to authorized society administrators or other authorized users where required for the operation of the society-management system.
+
+---
+
+7. Sharing of Information
+
+We do not sell your personal information.
+
+Information may be shared or made accessible only when reasonably necessary for operating the App, including:
+
+Society Management
+
+Authorized society management or administrators may access information required to manage residents, apartments, maintenance, complaints, visitors, bookings, notices, payments, and other society services.
+
+Service Providers
+
+We may use third-party service providers that process information on our behalf to provide technical infrastructure, authentication, cloud storage, notifications, analytics, crash reporting, or other application functionality.
+
+Legal Requirements
+
+We may disclose information where required to:
+
+- Comply with applicable law
+- Respond to valid legal processes
+- Protect the rights, safety, and security of users or the App
+- Investigate fraud, abuse, or security incidents
+
+---
+
+8. Data Security
+
+We take reasonable technical and organizational measures to protect information against unauthorized access, alteration, disclosure, loss, or misuse.
+
+Security measures may include:
+
+- User authentication
+- Access controls
+- Firebase security rules
+- Encryption during transmission
+- Restricted administrative access
+- Secure cloud infrastructure
+- Monitoring and security measures provided by applicable service providers
+
+However, no internet-based service or electronic storage system can be guaranteed to be completely secure.
+
+---
+
+9. Data Retention
+
+We retain personal information only for as long as reasonably necessary to:
+
+- Provide the App's services
+- Maintain society and apartment records
+- Fulfill legitimate operational requirements
+- Resolve disputes
+- Comply with legal obligations
+- Maintain security and prevent abuse
+
+Retention periods may vary depending on the type of information and the requirements of the society.
+
+When information is no longer required, we may delete or anonymize it in accordance with applicable requirements.
+
+---
+
+10. Account and Data Deletion
+
+Users may request deletion of their account and associated personal information by contacting us using the contact information provided below or by using the account-deletion option provided within the App, where available.
+
+Upon receiving a valid deletion request, we will take reasonable steps to delete the user's account and associated personal information, subject to information that we are legally required or permitted to retain.
+
+Some society records may need to be retained for legitimate administrative, accounting, security, dispute-resolution, or legal purposes.
+
+Account deletion may result in permanent loss of access to information associated with the account.
+
+---
+
+11. Children's Privacy
+
+The App is intended for use by residents, society members, and authorized users of apartment or residential communities.
+
+The App is not intentionally designed to collect personal information from children under the applicable minimum age without appropriate authorization.
+
+If you believe that a child has provided personal information through the App without appropriate authorization, please contact us so that we can review and take appropriate action.
+
+---
+
+12. Notifications
+
+If enabled, the App may use push notifications to provide:
+
+- Society announcements
+- Notices
+- Maintenance updates
+- Booking updates
+- Visitor-related notifications
+- Payment-related reminders
+- Other important application or society updates
+
+You may be able to control notification permissions through your device settings.
+
+---
+
+13. Permissions
+
+Depending on the features implemented in the App, the App may request device permissions such as:
+
+- Internet/network access
+- Notifications
+- Camera access
+- Photo/media access
+
+Permissions are requested only when required by a particular feature.
+
+For example, camera or media access may be required if the App allows users to upload photographs related to complaints, maintenance requests, profiles, or other society activities.
+
+If a permission is not required by the current version of the App, it will not be intentionally used for unrelated purposes.
+
+---
+
+14. Third-Party Services and Links
+
+The App may use third-party services to provide functionality, infrastructure, security, analytics, notifications, or other services.
+
+Third-party services operate under their own terms and privacy policies.
+
+We are not responsible for the privacy practices of third-party websites or services that are outside our control.
+
+---
+
+15. Your Privacy Rights
+
+Depending on your location and applicable law, you may have rights relating to your personal information, including:
+
+- Requesting access to your personal information
+- Requesting correction of inaccurate information
+- Requesting deletion of your information
+- Requesting information about how your data is used
+- Withdrawing consent where processing is based on consent
+- Raising a privacy-related complaint
+
+To exercise applicable rights, contact us using the details provided below.
+
+---
+
+16. International Data Processing
+
+Because the App uses cloud infrastructure and third-party service providers, information may be processed or stored in locations outside your country, subject to applicable laws and the terms of those service providers.
+
+Firebase provides information regarding its data-processing and security practices in its published documentation.
+
+---
+
+17. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time to reflect:
+
+- Changes to the App
+- New features
+- Changes in our data practices
+- Changes in applicable laws
+- Changes to third-party services
+
+When we make significant changes, we may update the "Last Updated" date and, where appropriate, provide additional notice through the App.
+
+You are encouraged to review this Privacy Policy periodically.
+
+---
+
+18. Contact Us
+
+If you have questions, concerns, requests, or complaints regarding this Privacy Policy or the handling of your personal information, please contact us:
+
+Developer/Organization: [Developer or Organization Name]
+App: Apartly
+Email: [Privacy Contact Email]
+Address: [Business/Developer Address, if applicable]
+
+We will make reasonable efforts to respond to privacy-related requests within a reasonable period.
+
+---
+
+19. Consent
+
+By using Apartly, you acknowledge that you have read this Privacy Policy and understand how your information may be collected, used, stored, and processed as described above.
+
+Terms and Conditions
+
+Last Updated: 15/08/2026
+
+These Terms and Conditions ("Terms", "Terms and Conditions") govern your access to and use of the Apartlymobile application ("App", "Application", "we", "us", or "our").
+
+By downloading, accessing, registering for, or using the App, you agree to be bound by these Terms and our Privacy Policy. If you do not agree with these Terms, please do not use the App.
+
+1. About the Application
+
+Apartly is a digital apartment and society management platform designed to help residents and authorized society management users manage apartment-related activities, including:
+
+- Apartment and resident information
+- Maintenance dues and payment records
+- Maintenance requests
+- Complaints
+- Facility bookings
+- Visitor management
+- Society notices and announcements
+- Society services
+- User profiles
+- Other apartment-management activities
+
+The availability of features may vary depending on the society, administrator configuration, user role, and version of the App.
+
+2. Eligibility
+
+You may use the App only if:
+
+- You are authorized to use the App by the relevant apartment/society management.
+- The information provided by you is accurate and up to date.
+- You comply with these Terms and all applicable laws.
+
+If your account is created or authorized by society management, your access may depend on your status as a resident, owner, tenant, staff member, administrator, or other authorized user.
+
+3. User Account
+
+Certain features require you to create or use an account.
+
+You are responsible for:
+
+- Providing accurate information.
+- Maintaining the confidentiality of your login credentials.
+- Keeping your account information updated.
+- Using your account only for legitimate purposes.
+- Immediately informing the appropriate administrator or us if you suspect unauthorized access.
+
+You must not share your account credentials with another person or use another person's account without authorization.
+
+We reserve the right to suspend or restrict an account if we reasonably believe that it has been misused, compromised, or used in violation of these Terms.
+
+4. User-Provided Information
+
+You may provide information while using features such as profiles, complaints, maintenance requests, bookings, visitor management, or society services.
+
+You agree that information submitted by you should:
+
+- Be accurate and truthful.
+- Not intentionally mislead other users or society management.
+- Not contain unlawful, threatening, abusive, defamatory, or harmful content.
+- Not infringe another person's privacy or intellectual property rights.
+- Not contain malicious software or harmful files.
+
+You are responsible for the information and content you submit through the App.
+
+5. Apartment and Society Information
+
+Information relating to apartments, residents, maintenance, complaints, visitors, bookings, payments, and notices may be entered or managed by authorized society administrators.
+
+The App acts as a digital management platform and does not independently guarantee the accuracy of information entered by residents, administrators, vendors, or other authorized users.
+
+If you identify incorrect information, you should contact the appropriate society administrator.
+
+6. Payments and Maintenance Dues
+
+The App may display maintenance dues, payment records, transaction information, or other society-related financial information.
+
+Users are responsible for reviewing payment information before making any payment or relying on displayed records.
+
+The App does not guarantee that payment information entered or provided by society management is free from errors.
+
+If an external payment gateway or payment provider is used, payments may also be subject to that provider's terms and conditions.
+
+We are not responsible for failures caused by banks, payment gateways, network providers, or other third-party financial services.
+
+7. Maintenance and Complaints
+
+The App may allow users to submit maintenance requests and complaints.
+
+Submitting a request does not guarantee:
+
+- Immediate action.
+- Acceptance of the complaint.
+- A particular resolution.
+- A particular response time.
+
+The relevant society management, maintenance staff, or authorized service provider is responsible for reviewing and resolving requests.
+
+Users should provide accurate and sufficient information when submitting a request.
+
+8. Visitor Management
+
+Visitor-management features may allow residents or authorized users to submit, approve, reject, or view visitor-related information.
+
+Users must provide accurate visitor information and should obtain any permissions or consent required by applicable law before submitting another person's personal information.
+
+Visitor access decisions may ultimately depend on society security personnel or management.
+
+The App does not guarantee physical security or prevent unauthorized individuals from entering a property.
+
+9. Facility and Service Bookings
+
+Where booking functionality is available:
+
+- Bookings are subject to availability.
+- Society rules may apply to specific facilities.
+- Management may approve, reject, modify, or cancel bookings where permitted.
+- Users are responsible for following facility rules.
+- Repeated misuse of booking facilities may result in restrictions.
+
+Any applicable charges, cancellation policies, or usage limits may be determined by the society management.
+
+10. Notices and Announcements
+
+The App may display notices and announcements published by authorized society management.
+
+Users are responsible for reviewing important notices and updates.
+
+The App does not guarantee that every notice will be delivered immediately or successfully to every user due to factors such as device settings, network availability, notification permissions, or technical issues.
+
+11. Acceptable Use
+
+You agree not to:
+
+- Use the App for unlawful purposes.
+- Attempt to gain unauthorized access to another account.
+- Access data that you are not authorized to access.
+- Interfere with the operation or security of the App.
+- Attempt to reverse engineer, decompile, or modify the App except where expressly permitted by applicable law.
+- Introduce viruses, malware, or other harmful code.
+- Scrape, copy, or systematically extract information without authorization.
+- Impersonate another person or administrator.
+- Submit false or fraudulent information.
+- Harass, threaten, or abuse other users.
+- Use the App to distribute spam or unauthorized advertising.
+- Circumvent security or access-control mechanisms.
+
+Violation of these requirements may result in suspension or termination of access.
+
+12. Society Rules
+
+Use of the App does not replace the rules, regulations, policies, or bylaws established by your apartment or housing society.
+
+Users must continue to comply with applicable society rules and regulations.
+
+Where there is a conflict between information displayed in the App and an officially issued society rule or legally binding document, users should contact the society management for clarification.
+
+13. Third-Party Services
+
+The App may rely on third-party services and technologies, including cloud hosting, authentication, notifications, analytics, crash reporting, storage, payment services, or other infrastructure.
+
+For example, the App may use Google Firebase services for authentication and cloud data storage.
+
+Third-party services may have their own terms and privacy policies. Your use of such services may be subject to their respective terms.
+
+We are not responsible for the independent operation, availability, or policies of third-party services.
+
+14. Intellectual Property
+
+Unless otherwise stated, the App, including its software, interface, design, branding, graphics, logos, text, and other original materials, is owned by or licensed to the developer.
+
+You are granted a limited, non-exclusive, non-transferable, revocable right to use the App for its intended purpose.
+
+You may not copy, reproduce, distribute, sell, modify, publish, or commercially exploit any part of the App without appropriate authorization.
+
+15. Availability of the App
+
+We aim to keep the App available and functional, but we do not guarantee that:
+
+- The App will always be available.
+- The App will operate without interruption.
+- All features will always be available.
+- The App will be free from bugs or technical errors.
+- Data or information will always be transmitted without delay.
+- The App will work on every device or operating-system version.
+
+We may modify, update, suspend, or discontinue features of the App at any time.
+
+16. Updates
+
+We may release updates, patches, improvements, or security fixes from time to time.
+
+You may need to install updates to continue using certain features.
+
+Continuing to use the App after an update may constitute acceptance of the updated version of these Terms.
+
+17. Privacy
+
+Your use of the App is also governed by our Privacy Policy, which explains how personal information is collected, used, stored, and protected.
+
+You should review the Privacy Policy before using the App.
+
+18. Account Suspension and Termination
+
+We or authorized society management may restrict, suspend, or terminate access to an account where reasonably necessary, including when:
+
+- These Terms are violated.
+- The account is used fraudulently or unlawfully.
+- Unauthorized access is suspected.
+- The user is no longer authorized to access the society system.
+- Required by applicable law.
+- Suspension is necessary to protect the App, society, or other users.
+
+Where appropriate, users may contact the relevant administrator to request clarification.
+
+19. Account Deletion
+
+You may request deletion of your account according to the account-deletion process provided by the App or by contacting the developer.
+
+Deletion may permanently remove access to your account and associated information.
+
+Certain information may be retained where required or permitted for legitimate administrative, security, accounting, dispute-resolution, or legal purposes.
+
+Details regarding personal-data deletion are described in our Privacy Policy.
+
+20. Disclaimer
+
+The App is provided as a digital management platform and is not a substitute for professional, legal, financial, security, medical, or other professional advice.
+
+We do not guarantee the accuracy, completeness, or reliability of information entered by users, society management, vendors, or other third parties.
+
+We are not responsible for decisions made solely on the basis of information displayed through the App.
+
+21. Limitation of Liability
+
+To the maximum extent permitted by applicable law, the developer and its authorized representatives shall not be liable for indirect, incidental, special, consequential, or other losses arising from the use of or inability to use the App, including losses resulting from:
+
+- Service interruptions.
+- Incorrect information submitted by users or administrators.
+- Third-party service failures.
+- Network or device problems.
+- Unauthorized access resulting from circumstances outside reasonable control.
+- Loss of data where recovery is not technically possible.
+- Booking, payment, maintenance, visitor, or society-management disputes.
+
+Nothing in these Terms excludes or limits liability that cannot legally be excluded or limited under applicable law.
+
+22. Indemnification
+
+To the extent permitted by applicable law, you agree to hold harmless the developer, its representatives, and authorized service providers from claims, losses, liabilities, damages, or expenses arising from:
+
+- Your misuse of the App.
+- Your violation of these Terms.
+- Information or content submitted by you.
+- Your violation of another person's rights.
+- Your violation of applicable laws or society rules.
+
+23. Changes to These Terms
+
+We may update these Terms from time to time due to changes in:
+
+- App functionality.
+- Society-management features.
+- Third-party services.
+- Legal or regulatory requirements.
+- Business or operational practices.
+
+The updated Terms will be made available through the App or the applicable publication location.
+
+The "Last Updated" date will indicate when these Terms were most recently revised.
+
+24. Governing Law
+
+These Terms shall be governed by and interpreted in accordance with the applicable laws of India, unless another jurisdiction is legally required to apply.
+
+Any disputes relating to the App or these Terms shall be subject to the jurisdiction of the courts having appropriate jurisdiction under applicable law.
+
+25. Severability
+
+If any provision of these Terms is determined to be invalid, unlawful, or unenforceable, that provision shall be interpreted or modified to the extent necessary, and the remaining provisions shall continue to remain effective.
+
+26. Entire Agreement
+
+These Terms, together with the Privacy Policy and any applicable society-specific rules or policies, constitute the terms governing your use of the App.
+
+27. Contact Us
+
+For questions, concerns, technical issues, or requests regarding these Terms, contact:
+
+Developer/Organization: [Developer or Organization Name]
+App Name: Apartment Management System
+Email: [Contact Email]
+Address: [Business/Developer Address, if applicable]
+
+28. Acceptance
+
+By accessing or using Apartment Management System, you confirm that you have read, understood, and agreed to these Terms and Conditions.
+
+If you do not agree with these Terms, you should discontinue use of the App.
